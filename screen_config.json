@@ -1,0 +1,98 @@
+{
+  "templates": "templates_example.csv",
+  "monomers": "monomers.csv",
+  "initiators": "initiators.csv",
+  "select": {
+    "templates": [],
+    "monomers": [],
+    "initiators": [
+      "BPO"
+    ]
+  },
+  "grid": {
+    "Nx": 30,
+    "Nz": 10
+  },
+  "process": {
+    "P_vac_kpa": [
+      10.0,
+      5.0,
+      1.0
+    ],
+    "T_inf_c": 20.0,
+    "inf_hours": [
+      3.0
+    ],
+    "t_max_hours": 24.0,
+    "target_acetone_vol_pct": 15.0,
+    "gamma": 1.0,
+    "initiator_wt_pct": [
+      0.3
+    ],
+    "schedules": {
+      "fast_70C": "0:20,30:70,300:70",
+      "staged_45_then_70C": "0:20,30:45,150:45,180:70,360:70"
+    },
+    "P_amb_kpa": 101.3,
+    "sealed": true,
+    "phi_surf_cure": 0.0,
+    "p_air0_kpa": 0.0,
+    "gas_surface_kpa": 0.0,
+    "alpha_trap": 0.2,
+    "tau_h_s": 60.0,
+    "E_D_J_mol": 20000.0,
+    "b_D": 15.0,
+    "gas_D_factor": 3.0,
+    "gas_b_fraction": 0.5
+  },
+  "optimize": {
+    "alpha_done": 0.95,
+    "inf_hours_grid": [
+      0.25,
+      0.5,
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      12,
+      16,
+      24
+    ],
+    "cure_T_c": [
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80
+    ],
+    "initiator_wt_pct": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      1.0
+    ],
+    "prehold": [
+      [
+        0,
+        0
+      ],
+      [
+        45,
+        60
+      ],
+      [
+        45,
+        120
+      ]
+    ],
+    "ramp_c_per_min": 1.5,
+    "max_cure_hours": 12,
+    "dt_hold_s": 120,
+    "max_acetone_at_gel_vol_pct": 15
+  }
+}

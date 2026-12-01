@@ -1,0 +1,5 @@
+name,thickness_mm,length_mm,porosity,K_L_m2,K_T_m2,r_L_um,r_T_um,solid_rho_g_cm3,solid_cp_J_g_K,tau_h_s
+wood_plate_1mm,1.0,25,0.60,3.75e-12,1.5e-17,10,0.1,1.5,1.7,60
+wood_plate_2mm,2.0,25,0.60,3.75e-12,1.5e-17,10,0.1,1.5,1.7,120
+wood_plate_1mm_tightpits,1.0,25,0.60,3.75e-12,5.0e-18,10,0.1,1.5,1.7,60
+open_lattice_2mm,2.0,25,0.80,2.0e-10,1.0e-10,50,50,1.2,1.5,120
